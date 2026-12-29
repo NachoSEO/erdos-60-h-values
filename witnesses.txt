@@ -1,0 +1,7 @@
+# n | base C4-free graph (graph6, final_L_*.g6) | added edges | edges of result | 4-cycles of result (brute force over 4-sets)
+20 | S????}OaIDCdS?K?OOSGBPC_aPIOQ`OL? | [(0, 3)] | 47 | 3
+20 | S????OV_cGr?P@G`i@@__OSc`HaS@@W?c | [(0, 3), (0, 4)] | 47 | 3
+21 | T?ACC@CHGd@LB?D?`Q?a`Ga_`DACBIACrw?? | [(0, 1)] | 51 | 3
+21 | T??CCBwO_QaQA_OOcOOaPGPOcW?gEGWGPC?p | [(0, 1), (0, 5)] | 51 | 3
+23 | V????gKCgUCOK?I?c_caGQHECaACSI_`@D@?_cOKOPA? | [(0, 11)] | 57 | 3
+23 | V????CKCxCC_OaGOGgKKGAGoHC?gPCOOMO@WS@`F@_?? | [(0, 1), (0, 4)] | 57 | 3
