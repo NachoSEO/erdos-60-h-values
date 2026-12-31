@@ -6,6 +6,14 @@ authors:
   - family-names: Mascort
     given-names: Nacho
 license: MIT
+doi: "10.5281/zenodo.25824097"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25824097"
+    description: "All versions (concept DOI)"
+  - type: doi
+    value: "10.5281/zenodo.25824098"
+    description: "Version 1.0"
 repository-code: "https://github.com/NachoSEO/erdos-60-h-values"
 date-released: "2026-12-31"
 keywords:

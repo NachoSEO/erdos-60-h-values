@@ -1,5 +1,7 @@
 # Erdős #60: exact values h(20) = h(21) = h(23) = 3
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25824097.svg)](https://doi.org/10.5281/zenodo.25824097)
+
 Let ex(n; C₄) be the largest number of edges in an n-vertex graph with no 4-cycle, and let
 
 > h(n) = least number of 4-cycles (as subgraphs, not necessarily induced) in a graph on n vertices with ex(n; C₄) + 1 edges.
@@ -73,6 +75,10 @@ These small values are not new (see Qiao–Zhan, arXiv:2001.11723, and the erdos
 - The values ex(n; C₄) for n ≤ 23 come from the literature and the Afzaly–McKay table. `verify_ex.py` rechecks them by induction with this code, so in the end they rest on the same generator.
 - Correctness of nauty (`geng`, `labelg`).
 - No Lean formalisation.
+
+## How to cite
+
+Nacho Mascort, *Erdős Problem #60: exact values h(20) = h(21) = h(23) = 3*, Zenodo, 2026. https://doi.org/10.5281/zenodo.25824097 (all versions; v1.0 is https://doi.org/10.5281/zenodo.25824098).
 
 ## Authorship and AI disclosure
 
