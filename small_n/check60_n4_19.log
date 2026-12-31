@@ -1,0 +1,48 @@
+n=4 j=1: |L|=1 min C4 after adding 1 edge(s) = 1  witness ('CN', ((0, 1),))
+n=4 j=2: |L|=3 min C4 after adding 2 edge(s) = 1  witness ('CF', ((0, 1), (0, 2)))
+=> h(4) >= 1 (capped at 3); best found graph has 1 four-cycles
+n=5 j=1: |L|=1 min C4 after adding 1 edge(s) = 2  witness ('D`{', ((0, 2),))
+n=5 j=2: |L|=4 min C4 after adding 2 edge(s) = 2  witness ('D@{', ((0, 1), (0, 2)))
+=> h(5) >= 2 (capped at 3); best found graph has 2 four-cycles
+n=6 j=1: |L|=4 min C4 after adding 1 edge(s) = 1  witness ('E@pw', ((0, 1),))
+n=6 j=2: |L|=11 min C4 after adding 2 edge(s) = 1  witness ('E?Fw', ((0, 1), (0, 2)))
+=> h(6) >= 1 (capped at 3); best found graph has 1 four-cycles
+n=7 j=1: |L|=5 min C4 after adding 1 edge(s) = 1  witness ('F@hUW', ((0, 2),))
+n=7 j=2: |L|=17 min C4 after adding 2 edge(s) = 1  witness ('F?C~G', ((0, 1), (0, 3)))
+=> h(7) >= 1 (capped at 3); best found graph has 1 four-cycles
+n=8 j=1: |L|=5 min C4 after adding 1 edge(s) = 1  witness ('G?SuTK', ((1, 2),))
+n=8 j=2: |L|=31 min C4 after adding 2 edge(s) = 1  witness ('G?D`uW', ((0, 4), (1, 2)))
+=> h(8) >= 1 (capped at 3); best found graph has 1 four-cycles
+n=9 j=1: |L|=10 min C4 after adding 1 edge(s) = 1  witness ('H?DPTjI', ((0, 1),))
+n=9 j=2: |L|=74 min C4 after adding 2 edge(s) = 1  witness ('H??g}Pp', ((0, 4), (1, 2)))
+=> h(9) >= 1 (capped at 3); best found graph has 1 four-cycles
+n=10 j=1: |L|=2 min C4 after adding 1 edge(s) = 1  witness ('IqKaK?X@w', ((3, 6),))
+n=10 j=2: |L|=34 min C4 after adding 2 edge(s) = 1  witness ('I?EJQ_phG', ((0, 1), (0, 7)))
+=> h(10) >= 1 (capped at 3); best found graph has 1 four-cycles
+n=11 j=1: |L|=11 min C4 after adding 1 edge(s) = 1  witness ('J?ObCeLU@g_', ((0, 3),))
+n=11 j=2: |L|=146 min C4 after adding 2 edge(s) = 1  witness ('J??IOyQhJa?', ((0, 2), (1, 2)))
+=> h(11) >= 1 (capped at 3); best found graph has 1 four-cycles
+n=12 j=1: |L|=3 min C4 after adding 1 edge(s) = 2  witness ('KCObdRCC_Q_f', ((0, 1),))
+n=12 j=2: |L|=82 min C4 after adding 2 edge(s) = 2  witness ('K??HGmaSSpLA', ((0, 1), (0, 3)))
+=> h(12) >= 2 (capped at 3); best found graph has 2 four-cycles
+n=13 j=1: |L|=2 min C4 after adding 1 edge(s) = 2  witness ('L??G]OxhAgkOc`', ((0, 1),))
+n=13 j=2: |L|=39 min C4 after adding 2 edge(s) = 2  witness ('L??E@SVkCWk_U@', ((0, 1), (2, 3)))
+=> h(13) >= 2 (capped at 3); best found graph has 2 four-cycles
+n=14 j=1: |L|=1 min C4 after adding 1 edge(s) = 2  witness ('M@?HOioRJCIGa``Q?', ((0, 9),))
+n=14 j=2: |L|=24 min C4 after adding 2 edge(s) = 2  witness ('M??G{QCQPHIEKQw_?', ((0, 6), (1, 2)))
+=> h(14) >= 2 (capped at 3); best found graph has 2 four-cycles
+n=15 j=1: |L|=2 min C4 after adding 1 edge(s) = 2  witness ('N{c?I?PAPGcSDIAdGw?', ((0, 14),))
+n=15 j=2: |L|=22 min C4 after adding 2 edge(s) = 2  witness ('N??GWO`C]QI_W_hHQQO', ((1, 2), (1, 3)))
+=> h(15) >= 2 (capped at 3); best found graph has 2 four-cycles
+n=16 j=1: |L|=2 min C4 after adding 1 edge(s) = 2  witness ('OIO?H?`D?W`WCgx_QIcPS', ((2, 5),))
+n=16 j=2: |L|=26 min C4 after adding 2 edge(s) = 2  witness ('O?CO?CH@[KHOs?KotDBGg', ((0, 1), (0, 8)))
+=> h(16) >= 2 (capped at 3); best found graph has 2 four-cycles
+n=17 j=1: |L|=1 min C4 after adding 1 edge(s) = 3  witness ('P?C?H?`D?SV?X`SSHDCH`_qO', ((0, 1),))
+n=17 j=2: |L|=36 min C4 after adding 2 edge(s) = 2  witness ('P@C@@KO@WSOCP??jhBCwCw@G', ((0, 5), (1, 2)))
+=> h(17) >= 2 (capped at 3); best found graph has 2 four-cycles
+n=18 j=1: |L|=1 min C4 after adding 1 edge(s) = 3  witness ('Q?C??CCeAEcf`O_gI_PcBQGOhAG', ((0, 1),))
+n=18 j=2: |L|=63 min C4 after adding 2 edge(s) = 2  witness ('Q??G??`DOcU?I`OskcAoOaWEEG_', ((0, 7), (2, 3)))
+=> h(18) >= 2 (capped at 3); best found graph has 2 four-cycles
+n=19 j=1: |L|=5 min C4 after adding 1 edge(s) = 2  witness ('R@Q?_OC@H?G@OcGSoPSAIChCHgfw??', ((1, 9),))
+n=19 j=2: |L|=223 min C4 after adding 2 edge(s) = 2  witness ('R??G`?_G?XARDOAoQCSObOgPCQMAW?', ((0, 1), (2, 10)))
+=> h(19) >= 2 (capped at 3); best found graph has 2 four-cycles

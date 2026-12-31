@@ -58,6 +58,16 @@ python3 verify_ex.py 23
 
 The final lists are included in `lists/` (graph6, one graph per line). `SHA256SUMS` lists their hashes. Intermediate levels are regenerated into `data/`.
 
+## Small n: h(4..19) with the same code
+
+`small_n/check60_n4_19.log` runs the same `gen60.py` and `check60.py` for every 4 ≤ n ≤ 19 (about 1.5 CPU-minutes). Each line gives |L(n, ex − j + 1)| and the least 4-cycle count after adding j edges, with a witness, so each value below is exact:
+
+| n | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| h(n) | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
+
+These small values are not new (see Qiao–Zhan, arXiv:2001.11723, and the erdosproblemaday.com working report on #60); they are included so that one repository covers h(n) for 4 ≤ n ≤ 23. They were not part of the reviewed submission nww4cf.
+
 ## Trust boundary
 
 - The values ex(n; C₄) for n ≤ 23 come from the literature and the Afzaly–McKay table. `verify_ex.py` rechecks them by induction with this code, so in the end they rest on the same generator.
