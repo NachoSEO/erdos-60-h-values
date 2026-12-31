@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these results or this code, please cite it as below."
+title: "Erdős Problem #60: exact values h(20) = h(21) = h(23) = 3"
+type: software
+authors:
+  - family-names: Mascort
+    given-names: Nacho
+license: MIT
+repository-code: "https://github.com/NachoSEO/erdos-60-h-values"
+date-released: "2026-12-31"
+keywords:
+  - "Erdős problems"
+  - "extremal graph theory"
+  - "4-cycles"
+  - "C4-free graphs"
+abstract: >-
+  Exhaustive computer-assisted proof that h(20) = h(21) = h(23) = 3, where h(n)
+  is the least number of 4-cycles in an n-vertex graph with ex(n; C4) + 1 edges
+  (Erdős Problem #60). Marked VERIFIED by erdosproblemaday.com (submission
+  nww4cf). Produced with Claude (Anthropic, Claude Opus 5.5 in Claude Code),
+  directed by Nacho Mascort.

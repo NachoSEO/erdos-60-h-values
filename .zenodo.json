@@ -1,0 +1,32 @@
+{
+  "title": "Erdős Problem #60: exact values h(20) = h(21) = h(23) = 3",
+  "upload_type": "software",
+  "description": "<p>Exhaustive, computer-assisted computation for Erdős Problem #60. Let ex(n; C4) be the largest number of edges in an n-vertex graph with no 4-cycle, and h(n) the least number of 4-cycles in an n-vertex graph with ex(n; C4) + 1 edges. This record proves h(20) = h(21) = h(23) = 3, closing three of the ranges 2 ≤ h(n) ≤ 3 left open by earlier tables.</p><p>The method reduces the question to adding one or two edges to C4-free graphs with ex(n) or ex(n) − 1 edges, enumerated up to isomorphism by a minimum-degree vertex-extension generator with nauty. Code, graph lists, witnesses and checksums are included.</p><p>Reviewed and marked VERIFIED by erdosproblemaday.com (submission nww4cf, 30 December 2026).</p><p>The computation, code and write-up were produced with Claude (Anthropic, Claude Opus 5.5 in Claude Code), directed by Nacho Mascort.</p>",
+  "creators": [
+    {
+      "name": "Mascort, Nacho"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Erdős problems",
+    "extremal graph theory",
+    "4-cycles",
+    "Turán numbers",
+    "C4-free graphs",
+    "computer-assisted proof"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://erdosproblemaday.com/submission/nww4cf",
+      "relation": "isReviewedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://erdosproblemaday.com/problem/60",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "AI assistance: Claude (Anthropic, Claude Opus 5.5 in Claude Code) wrote the code, ran the computation and drafted the write-up; Nacho Mascort directed the work."
+}
